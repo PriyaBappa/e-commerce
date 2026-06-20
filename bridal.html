@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Vogue Fashion - Party Wear</title>
+<link rel="stylesheet" href="bridal.css">
+</head>
+
+<body>
+
+
+<header class="header">
+    <h1 class="logo">VOGUE FASHION</h1>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="bridal.html" class="active">Bridal Wear</a>
+        <a href="cart.html">Cart 🛒</a>
+    </nav>
+</header>
+
+<center>
+<div class="search-container">
+
+    <select id="categoryFilter">
+        <option value="all">All Categories</option>
+        <option value="men">Men</option>
+        <option value="women">Women</option>
+    </select>
+
+    <div class="search-box">
+        <input 
+            type="text" 
+            id="searchInput"
+            placeholder="Search for products..."
+            onkeyup="showSuggestions()"
+        >
+        <div id="suggestionBox" class="suggestions"></div>
+    </div>
+
+</div>
+</center>
+
+<section class="page-title">
+    <h2>Bridal Wear Collection</h2>
+    <p><b>Make Your Wedding Memorable✨</b></p>
+</section>
+
+
+<section class="product-container">
+
+    
+    <div class="product-card">
+        <img src="img/bridal1.jpg">
+        <h3>Rajasthani Wedding Collection</h3>
+        <p class="price">₹5999</p>
+        <button onclick="addToCart('Rajasthani Wedding Collection',5999)">Add to Cart</button>
+    </div>
+
+    
+    <div class="product-card">
+        <img src="img/BW1.png">
+        <h3>Grand Bridal White Gown</h3>
+        <p class="price">₹3000</p>
+        <button onclick="addToCart('Grand Bridal White Gown',3000)">Add to Cart</button>
+    </div>
+
+    
+    <div class="product-card">
+        <img src="img/bridal2.jpg">
+        <h3>Traditional Wedding Wear</h3>
+        <p class="price">₹7999</p>
+        <button onclick="addToCart('Traditional Wedding Wear',7999)">Add to Cart</button>
+    </div>
+
+    
+    <div class="product-card">
+        <img src="img/BW2.png">
+        <h3>Dazzling White Cocktail Gown</h3>
+        <p class="price">₹5999</p>
+        <button onclick="addToCart('Dazzling White Cocktail Gown',5999)">Add to Cart</button>
+    </div>
+
+</section>
+
+
+<footer class="footer">
+    <p>© 2026 Vogue Fashion Studio</p>
+</footer>
+
+<script src="bridal.js"></script>
+
+</body>
+</html>

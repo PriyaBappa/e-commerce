@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Vogue Fashion - Party Wear</title>
+<link rel="stylesheet" href="party.css">
+</head>
+
+<body>
+
+<header class="header">
+    <h1 class="logo">VOGUE FASHION</h1>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="party.html" class="active">Party Wear</a>
+        <a href="cart.html">Cart 🛒</a>
+    </nav>
+</header>
+<center>
+<div class="search-container">
+
+    <select id="categoryFilter">
+        <option value="all">All Categories</option>
+        <option value="men">Men</option>
+        <option value="women">Women</option>
+    </select>
+
+    <div class="search-box">
+        <input 
+            type="text" 
+            id="searchInput"
+            placeholder="Search for products..."
+            onkeyup="showSuggestions()"
+        >
+        <div id="suggestionBox" class="suggestions"></div>
+    </div>
+
+</div>
+</center>
+
+
+<section class="page-title">
+    <h2>Party Wear Collection</h2>
+    <p><b>Shine Bright in Every Party✨</b></p>
+</section>
+
+
+<section class="product-container">
+
+    
+    <div class="product-card" data-name="party dress and suit" data-category="Men & women">
+        <img src="img/party1.jpg">
+        <h3>Couple Party Wear</h3>
+        <p class="price">₹999</p>
+        <button class="cart-btn" onclick="addToCart('Couple Party Wear',999)">Add To Cart</button>
+    </div>
+
+    
+    <div class="product-card" data-name="classy suit" data-category="Men">
+        <img src="img/gpt2.png">
+        <h3>Blue Classy Suit For Men</h3>
+        <p class="price">₹699</p>
+        <button class="cart-btn" onclick="addToCart('Blue Classy Suit For Men',699)">Add To Cart</button>
+    </div>
+
+    
+    <div class="product-card" data-name="black dress" data-category="women">
+        <img src="img/PW2.png">
+        <h3>Black Designer Dress</h3>
+        <p class="price">799</p>
+        <button class="cart-btn" onclick="addToCart('Black Designer Dress',799)">Add To Cart</button>
+    </div>
+
+    
+    <div class="product-card" data-name="blue gown" data-category="women">
+        <img src="img/PW3.png">
+        <h3>Dazzling Blue Cocktail Dress</h3>
+        <p class="price">₹599</p>
+        <button class="cart-btn" onclick="addToCart('Dazzling Blue Cocktail Dress',599)">Add To Cart</button>
+    </div>
+
+    <div class="product-card" data-name="white party dress" data-category="women">
+        <img src="img/PW4.png">
+        <h3>White Cocktail Dress</h3>
+        <p class="price">₹399</p>
+        <button class="cart-btn" onclick="addToCart('White Cocktail Dress',399)">Add To Cart</button>
+    </div>
+
+</section>
+
+
+<footer class="footer">
+    <p>© 2026 Vogue Fashion Studio</p>
+</footer>
+
+<script src="party.js"></script>
+
+</body>
+</html>

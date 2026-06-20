@@ -1,0 +1,153 @@
+body{
+    margin:0;
+    font-family: Arial, Helvetica, sans-serif;
+    background:white;
+}
+
+.page{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    padding-top:30px;
+}
+
+
+.logo-area{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+.logo-text{
+    font-size:40px;
+    font-weight:bold;
+    letter-spacing:4px;
+}
+
+.logo-sub{
+    margin-top:-10px;
+    font-size:14px;
+    color:#555;
+}
+
+.signin-box{
+    width:350px;
+    border:1px solid #ddd;
+    padding:25px;
+    border-radius:8px;
+    background:white;
+}
+
+.signin-box h2{
+    margin-top:0;
+}
+
+.signin-box label{
+    font-size:14px;
+    font-weight:bold;
+}
+
+.signin-box input{
+    width:100%;
+    padding:10px;
+    margin-top:5px;
+    margin-bottom:15px;
+    border:1px solid #a6a6a6;
+    border-radius:4px;
+}
+
+.primary-btn{
+    width:100%;
+    padding:10px;
+    background:#ffd814;
+    border:1px solid #fcd200;
+    border-radius:20px;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+.primary-btn:hover{
+    background:#f7ca00;
+}
+
+.secondary-btn{
+    width:100%;
+    padding:10px;
+    background:#e7e9ec;
+    border:1px solid #adb1b8;
+    border-radius:20px;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+.secondary-btn:hover{
+    background:#d5d9d9;
+}
+
+
+.terms{
+    font-size:12px;
+    color:#555;
+    margin-top:15px;
+}
+
+.help-toggle{
+    font-size:13px;
+    color:#007185;
+    cursor:pointer;
+    margin-top:10px;
+}
+
+.help-box{
+    display:none;
+    margin-top:10px;
+}
+
+.help-box a{
+    display:block;
+    font-size:13px;
+    color:#007185;
+    text-decoration:none;
+    margin:5px 0;
+}
+
+
+.divider{
+    text-align:center;
+    margin:20px 0;
+    position:relative;
+}
+
+.divider span{
+    background:white;
+    padding:0 10px;
+    color:#777;
+    font-size:12px;
+}
+
+.divider:before{
+    content:"";
+    height:1px;
+    background:#ddd;
+    position:absolute;
+    top:50%;
+    left:0;
+    right:0;
+    z-index:-1;
+}
+
+
+.footer{
+    text-align:center;
+    margin-top:30px;
+    font-size:12px;
+}
+
+.footer a{
+    margin:0 10px;
+    color:#0066c0;
+    text-decoration:none;
+}
+
+.footer p{
+    color:#555;
+}

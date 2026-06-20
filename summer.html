@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Vogue Fashion - Summer Wear</title>
+<link rel="stylesheet" href="summer.css">
+</head>
+
+<body>
+
+<header class="header">
+    <h1 class="logo">VOGUE FASHION</h1>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="summer.html" class="active">Summer Wear</a>
+        <a href="cart.html">Cart 🛒</a>
+    </nav>
+</header>
+
+<center>
+<div class="search-container">
+
+    <select id="categoryFilter">
+        <option value="all">All Categories</option>
+        <option value="men">Men</option>
+        <option value="women">Women</option>
+        <option value="kids">Kids</option>
+    </select>
+
+    <div class="search-box">
+        <input 
+            type="text" 
+            id="searchInput"
+            placeholder="Search for products..."
+            onkeyup="showSuggestions()"
+        >
+        <div id="suggestionBox" class="suggestions"></div>
+    </div>
+
+</div>
+</center>
+
+<section class="page-title">
+    <h2>Summer Collections</h2>
+    <p><b>Stay Sweat Free✨</b></p>
+</section>
+
+
+<section class="product-container">
+
+    
+    <div class="product-card">
+        <img src="img/SM2.png">
+        <h3>Men Skyblue Shirt</h3>
+        <p class="price">₹999</p>
+        <button onclick="addToCart('Men Skyblue Shirt',999)">Add to Cart</button>
+    </div>
+
+    
+    <div class="product-card">
+        <img src="img/SW1.png">
+        <h3>Women Top</h3>
+        <p class="price">₹699</p>
+        <button onclick="addToCart('Women Top',699)">Add to Cart</button>
+    </div>
+
+    
+    <div class="product-card">
+        <img src="img/SM1.png">
+        <h3>Men Sandal Shirt</h3>
+        <p class="price">₹799</p>
+        <button onclick="addToCart('Men Sandal Shirt',799)">Add to Cart</button>
+    </div>
+
+    
+    <div class="product-card">
+        <img src="img/SW2.png">
+        <h3>Women Cocktail Dress Top</h3>
+        <p class="price">₹599</p>
+        <button onclick="addToCart('Women Cocktail Dress Top',599)">Add to Cart</button>
+    </div>
+
+    <div class="product-card">
+        <img src="img/RW1.jpg">
+        <h3>Men Blue Shirt</h3>
+        <p class="price">₹399</p>
+        <button onclick="addToCart('Men Blue Shirt',399)">Add to Cart</button>
+    </div>
+
+</section>
+
+
+
+<footer class="footer">
+    <p>© 2026 Vogue Fashion Studio</p>
+</footer>
+
+<script src="summer.js"></script>
+
+</body>
+</html>

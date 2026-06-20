@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Vogue Fashion - Winter Wear</title>
+<link rel="stylesheet" href="winter.css">
+</head>
+
+<body>
+
+<header class="header">
+    <h1 class="logo">VOGUE FASHION</h1>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="winter.html" class="active">Winter Wear</a>
+        <a href="cart.html">Cart 🛒</a>
+    </nav>
+</header>
+
+<center>
+<div class="search-container">
+
+    <select id="categoryFilter">
+        <option value="all">All Categories</option>
+        <option value="men">Men</option>
+        <option value="women">Women</option>
+        <option value="kids">Kids</option>
+    </select>
+
+    <div class="search-box">
+        <input 
+            type="text" 
+            id="searchInput"
+            placeholder="Search for products..."
+            onkeyup="showSuggestions()"
+        >
+        <div id="suggestionBox" class="suggestions"></div>
+    </div>
+
+</div>
+</center>
+
+<section class="page-title">
+    <h2>Summer Collections</h2>
+    <p><b>Stay Warm and Explore✨</b></p>
+</section>
+
+
+<section class="product-container">
+
+    
+    <div class="product-card">
+        <img src="img/win1.jpg">
+        <h3>Korean Style Winter Wear</h3>
+        <p class="price">₹599</p>
+        <button onclick="addToCart('Korean Style Winter Wear',599)">Add to Cart</button>
+    </div>
+
+    
+    <div class="product-card">
+        <img src="img/win2.jpg">
+        <h3>Women Sweater</h3>
+        <p class="price">₹499</p>
+        <button onclick="addToCart('Women Sweater',499)">Add to Cart</button>
+    </div>
+
+    
+    <div class="product-card">
+        <img src="img/win3.jpg">
+        <h3>Men Sweater</h3>
+        <p class="price">₹899</p>
+        <button onclick="addToCart('Men Sweater',899)">Add to Cart</button>
+    </div>
+
+    
+    <div class="product-card">
+        <img src="img/SS4.jpg">
+        <h3>Men Winter Full Shirt</h3>
+        <p class="price">₹699</p>
+        <button onclick="addToCart('Men Winter Full Shirt',699)">Add to Cart</button>
+    </div>
+
+    <div class="product-card">
+        <img src="img/SS3.jpg">
+        <h3>Men Winter Shirt</h3>
+        <p class="price">₹599</p>
+        <button onclick="addToCart('Men Winter Shirt',599)">Add to Cart</button>
+    </div>
+
+</section>
+
+
+
+<footer class="footer">
+    <p>© 2026 Vogue Fashion Studio</p>
+</footer>
+
+<script src="winter.js"></script>
+
+</body>
+</html>

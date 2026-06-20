@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Vougue Fashion Studio</title>
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<header>
+
+<div class="menu-icon" onclick="openMenu()">
+  <i class="fas fa-bars"></i>
+</div>
+
+<h1 class="logo">VOGUE FASHION STUDIO</h1>
+
+<nav class="desktop-nav">
+  <a href="index.html">Home</a>
+  <a href="shop.html">Shop</a>
+  <a href="contact.html">Contact</a>
+  <a href="cart.html">Cart 🛒 (<span id="count">0</span>)</a>
+</nav>
+
+</header>
+
+<div id="overlay" onclick="closeMenu()"></div>
+
+
+<div id="sideMenu" class="side-menu">
+
+<a href="index.html"><i class="fas fa-home"></i> Home</a>
+
+<div class="menu-title">Categories</div>
+<a href="men.html"><i class="fas fa-male"></i> Men</a>
+<a href="women.html"><i class="fas fa-female"></i> Women</a>
+<a href="kids.html"><i class="fas fa-child"></i> Kids</a>
+
+<a href="#"><i class="fas fa-heart"></i> Wishlist</a>
+<a href="#"><i class="fas fa-star"></i> Best Sellers</a>
+<a href="#"><i class="fas fa-box"></i> My Orders</a>
+<a href="#"><i class="fas fa-headset"></i> Support</a>
+<a href="#"><i class="fas fa-question-circle"></i> FAQ & Help</a>
+<a href="signin.html"><i class="fas fa-user"></i> Sign In</a>
+
+</div>
+
+<section class="hero">
+
+  <div class="slideshow">
+
+    <img class="slide active" src="img/gpt.png">
+    <img class="slide" src="img/gpt3.jpg">
+    <img class="slide" src="img/gpt2.png">
+    <img class="slide" src="img/gpt1.png">
+
+  </div>
+
+  
+  <div class="hero-text">
+    <h1>Vogue Fashion</h1>
+    <p>Trendy | Stylish | Affordable</p>
+    <button onclick="scrollToProducts()">Shop Now</button>
+  </div>
+
+ 
+  <button class="prev" onclick="changeSlide(-1)">❮</button>
+  <button class="next" onclick="changeSlide(1)">❯</button>
+
+</section>
+
+
+<section class="products" id="products">
+
+  <div class="card">
+    <h3>Party Wear</h3>
+     <a href="party.html">
+    <img src="img/party1.jpg" class="click-img" style="height: 80%;">
+     </a>
+  </div>
+
+  <div class="card">
+     <h3>Bridal Wear</h3>
+     <a href="bridal.html">
+    <img src="img/bridal1.jpg" class="click-img" style="height: 80%;">
+     </a>
+  </div>
+
+  <div class="card">
+    <h3>Summer Wear</h3>
+     <a href="summer.html">
+    <img src="img/summer.jpg" class="click-img" style="height: 80%;">
+     </a>
+  </div>
+
+  <div class="card">
+    <h3>Casual Wear</h3>
+     <a href="casual.html">
+    <img src="img/casual1.jpg" class="click-img" style="height: 80%;">
+     </a>
+  </div>
+
+  <div class="card">
+    <h3>Winter Wear</h3>
+     <a href="winter.html">
+    <img src="img/winter.jpg" class="click-img" style="height: 80%;">
+     </a>
+  </div>
+
+</section>
+
+<script src="script.js"></script>
+
+<footer class="footer">
+
+  <div class="footer-top">
+
+    <div class="footer-column">
+      <h3>Shop</h3>
+      <ul>
+        <li><a href="#">New Arrivals</a></li>
+        <li><a href="#">Tops</a></li>
+        <li><a href="#">Skirts</a></li>
+        <li><a href="#">Trousers</a></li>
+        <li><a href="#">Shirts</a></li>
+        <li><a href="#">Midi</a></li>
+        <li><a href="#">Jumpsuit</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-column">
+      <h3>Support</h3>
+      <ul>
+        <li><a href="#">Return & Exchange Policy</a></li>
+        <li><a href="#">Privacy Policy</a></li>
+        <li><a href="#">FAQ</a></li>
+        <li><a href="#">Support</a></li>
+        <li><a href="#">Shipping</a></li>
+        <li><a href="#">Terms of Service</a></li>
+        <li><a href="#">About Us</a></li>
+      </ul>
+    </div>
+
+  </div>
+
+  <hr>
+
+  <div class="footer-brand">
+    <h1 class="brand-logo">Vougue Fashion</h1>
+
+    <div class="social-icons">
+      <i class="fab fa-facebook"></i>
+      <i class="fab fa-youtube"></i>
+      <i class="fab fa-instagram"></i>
+      <i class="fab fa-snapchat"></i>
+    </div>
+
+    <p class="address">
+      LLoud Private Ltd<br>
+      Building No.: H-58, VKC Road, RajPaul Nagar, Gupta colony,
+      Mangalore, 540067
+    </p>
+
+    <div class="payment-icons">
+      <img src="img/visa.png">
+      <img src="img/mastercard.jpg">
+      <img src="img/paytm.png">
+      <img src="img/gpay.png">
+    </div>
+
+    <p class="copyright">
+      © 2026 Lloud Private Limited. All rights Reserved.
+    </p>
+  </div>
+
+</footer>
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ecommerce Category Scroll</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+
+  <h1 class="logo">VOGUE FASHION HAUL</h1>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="shop.html">Shop</a>
+    <a href="contact.html">Contact</a>
+    <a href="cart.html">Cart 🛒 (<span id="count">0</span>)</a>
+  </nav>
+
+</header>
+
+
+<section class="category-section">
+<h1>SHOP BY CATEGORY</h1>
+
+
+<div class="category-buttons">
+<button class="cat-btn active" onclick="filterCategory(event,'dress')">DRESSES</button>
+<button class="cat-btn" onclick="filterCategory(event,'top')">TOPS</button>
+<button class="cat-btn" onclick="filterCategory(event,'midi')">MIDI</button>
+<button class="cat-btn" onclick="filterCategory(event,'winter')">WINTERS</button>
+<button class="cat-btn" onclick="filterCategory(event,'shirts')">SHIRTS</button>
+</div>
+
+
+<div class="product-wrapper">
+<button class="scroll-btn left" onclick="scrollProducts(-1)">&#10094;</button>
+
+<div class="product-scroll" id="productScroll">
+
+<div class="product-card dress top">
+<span class="badge">Best Seller</span>
+<img src="https://images.unsplash.com/photo-1595777457583-95e059d581b8" alt="dress">
+<h3>Women Halter Neck Shimmer Dress in Red</h3>
+<p class="price">₹ 880.00</p>
+<button class="cart-btn" onclick="addToCart('Red Shimmer Dress',880)">Add To Cart</button>
+</div>
+
+<div class="product-card midi top dress">
+<img src="img/casual.jpg" alt="midi">
+<h3>Women Square Neck Maroon Midi Dress</h3>
+<p class="price">₹ 699.00</p>
+<button class="cart-btn" onclick="addToCart('Maroon Midi Dress',699)">Add To Cart</button>
+</div>
+
+<div class="product-card shirts dress">
+<img src="img/FM3.jpg" alt="shirt">
+<h3>Men's Casual White T-Shirt</h3>
+<p class="price">₹ 599.00</p>
+<button class="cart-btn" onclick="addToCart('White T-Shirt',599)">Add To Cart</button>
+</div>
+
+<div class="product-card midi top dress">
+<img src="img/CW4.jpg" alt="dress">
+<h3>Girls Casual Midi Top</h3>
+<p class="price">₹ 1,999.00</p>
+<button class="cart-btn" onclick="addToCart('Midi Top',1999)">Add To Cart</button>
+</div>
+
+<div class="product-card shirts dress">
+<span class="badge">Best Seller</span>
+<img src="https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf" alt="shirt">
+<h3>Men's Combo Shirts</h3>
+<p class="price">₹1,199.00</p>
+<button class="cart-btn" onclick="addToCart('Men shirts',1199)">Add To Cart</button>
+</div>
+
+<div class="product-card winter">
+<img src="img/win3.jpg" alt="jacket">
+<h3>Winter Jacket</h3>
+<p class="price">₹ 2,150.00</p>
+<button class="cart-btn" onclick="addToCart('Winter Jacket',2499)">Add To Cart</button>
+</div>
+
+</div>
+
+<button class="scroll-btn right" onclick="scrollProducts(1)">&#10095;</button>
+</div>
+</section>
+
+
+<script src="script.js"></script>
+</body>
+</html>
